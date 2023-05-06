@@ -1,6 +1,6 @@
 # Read from data file
 ```lua
-file = {} -- Create a variable in which it will be stored
+local file = {} -- Create a variable in which it will be stored
 -- Here we are loading the file with the path, the mode "t" (Only text chunks.) and out variable in which we will load the config
 local f,err = loadfile("path/to/file", "t", file) -- load the file
 if f then
@@ -19,7 +19,7 @@ end
 -- file: the file to write in
 -- name: name of the whole module
 -- config: the config module
-local function config_writer(file, name, config)
+function config_writer(file, name, config)
     -- Write start of config 
     file:write(name .. " = {\n")
 
