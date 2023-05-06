@@ -1,7 +1,7 @@
 # Creation
-The Ip config file will be created at startup. The creator is under [/boot/95_network.lua](https://github.com/OpenComputersCollection/OwOS/blob/main/boot/95_network.lua). It will create the file `/etc/network/interface`. The folder in /etc will be created automaticaly.
+The Ip config file will be created at startup. The creator is under [/boot/95_network.lua](https://github.com/OpenComputersCollection/OwOS/blob/main/boot/95_network.lua). It will create the file `/etc/network/interface`. The folder in /etc will be created automatically.
 
-`This tool doesn't overwrite the config at boot.` \
+`This tool overwrites the config at boot.` \
 If you want to regenerate it delete the folder "/etc/network".
 
 # Config file
