@@ -14,3 +14,21 @@ end
 
 
 # Write to data file
+```lua
+-- config_writer
+-- file: the file to write in
+-- name: name of the whole module
+-- config: the config module
+local function config_writer(file, name, config)
+    -- Write start of config 
+    file:write(name .. " = {\n")
+
+    -- Go through all config fields
+    for key, value in pairs(config) do
+        file:write(key .. "=" .. "\"" .. value .. "\"" .. ",\n")
+    end
+
+    -- End the config
+    file:write("}\n")
+end
+```
